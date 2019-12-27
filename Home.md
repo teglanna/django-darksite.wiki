@@ -1,0 +1,3 @@
+Welcome to the django-darksite wiki!
+
+This is a test wiki...
